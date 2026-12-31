@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevineVite</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="home">
+  <main class="shell">
+    <p class="brand">DevineVite</p>
+    <h1>La soirée mime, sans cartes.</h1>
+    <p class="lead">L’animateur crée la partie. La télé affiche le chrono. Chaque équipe joue sur son téléphone.</p>
+
+    <section class="panel">
+      <h2>Créer une partie</h2>
+      <label>Équipes <input id="teamCount" type="number" min="2" max="8" value="4"></label>
+      <label>Mots par équipe <input id="wordsPerTeam" type="number" min="1" max="30" value="15"></label>
+      <label>Chrono (secondes) <input id="turnSeconds" type="number" min="10" max="180" value="60"></label>
+      <button id="createBtn" type="button">Créer la partie</button>
+    </section>
+
+    <section class="panel">
+      <h2>Rejoindre</h2>
+      <label>Code <input id="joinCode" maxlength="4" placeholder="ABCD"></label>
+      <div class="row">
+        <a class="button ghost" id="joinTv" href="/tv">Ouvrir la télé</a>
+        <a class="button" id="joinPlay" href="/play">Jouer sur téléphone</a>
+      </div>
+    </section>
+    <p id="error" class="error" hidden></p>
+  </main>
+  <script src="/client.js"></script>
+</body>
+</html>

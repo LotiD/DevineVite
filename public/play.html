@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mimeur — DevineVite</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="play">
+  <main class="phone">
+    <p class="brand">DevineVite</p>
+    <p id="status" class="status">Choisis ton équipe</p>
+    <div id="teamPick" class="team-pick"></div>
+    <p id="subtheme" class="subtheme"></p>
+    <p id="word" class="word">Prêt ?</p>
+    <p id="timer" class="timer small">--</p>
+    <button id="readyBtn" type="button">C'est parti</button>
+    <div class="row">
+      <button id="foundBtn" type="button" class="ok">Trouvé</button>
+      <button id="passBtn" type="button" class="warn">Passer</button>
+    </div>
+    <p id="error" class="error" hidden></p>
+  </main>
+  <script src="/client.js"></script>
+</body>
+</html>

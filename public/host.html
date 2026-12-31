@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animateur — DevineVite</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="host">
+  <main class="shell wide">
+    <header class="top">
+      <p class="brand">DevineVite · Animateur</p>
+      <p>Code <strong id="code">----</strong></p>
+    </header>
+    <p id="status" class="status">Connexion…</p>
+    <section class="scoreboard" id="scores"></section>
+    <section class="stage">
+      <p id="roundTitle"></p>
+      <p id="teamName" class="team"></p>
+      <p id="timer" class="timer">60</p>
+      <p id="subtheme" class="subtheme"></p>
+      <p id="word" class="secret"></p>
+      <p id="mimeur">Mimeur : en attente</p>
+    </section>
+    <div class="row wrap">
+      <button id="prepareBtn" type="button">Lancer le tour</button>
+      <button id="pauseBtn" type="button">Pause</button>
+      <button id="resumeBtn" type="button">Reprendre</button>
+      <button id="finishBtn" type="button">Valider le tour</button>
+      <button id="replaceBtn" type="button">Libérer le téléphone de l'équipe</button>
+      <a class="button ghost" id="tvLink" href="/tv" target="_blank">Ouvrir la télé</a>
+    </div>
+    <section>
+      <h2>Journal</h2>
+      <ul id="log" class="log"></ul>
+    </section>
+    <p id="error" class="error" hidden></p>
+  </main>
+  <script src="/client.js"></script>
+</body>
+</html>
